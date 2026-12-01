@@ -26,6 +26,7 @@ class Solution {
             if(canEat(piles,h,mid)){
                 ans = mid;
                 high = mid-1;
+                if (ans == h) return ans;
             }
             else low = mid +1;
         }
