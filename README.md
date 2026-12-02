@@ -139,6 +139,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0992-subarrays-with-k-different-integers](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [0994-rotting-oranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1046-last-stone-weight](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1046-last-stone-weight/) | Easy |
 | [1314-matrix-block-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1314-matrix-block-sum/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -406,6 +407,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0713-subarray-product-less-than-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Pigeonhole Principle
