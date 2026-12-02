@@ -12,6 +12,7 @@ class Solution {
             int b = find(pairs.get(i).get(1));
 
             if(a != b) parent[b] = a;
+            
         }
 
         Map<Integer, PriorityQueue<Character>> group = new HashMap<>();
