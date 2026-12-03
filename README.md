@@ -177,6 +177,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0567-permutation-in-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0567-permutation-in-string/) | Medium |
 | [0645-set-mismatch](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0645-set-mismatch/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0692-top-k-frequent-words/) | Medium |
+| [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
@@ -265,6 +266,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0011-container-with-most-water](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0055-jump-game/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0881-boats-to-save-people/) | Medium |
 | [1405-longest-happy-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1405-longest-happy-string/) | Medium |
 ## Database
@@ -296,6 +298,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0647-palindromic-substrings](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0692-top-k-frequent-words/) | Medium |
+| [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1405-longest-happy-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1405-longest-happy-string/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -372,6 +375,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0567-permutation-in-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0567-permutation-in-string/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0647-palindromic-substrings/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0881-boats-to-save-people/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
