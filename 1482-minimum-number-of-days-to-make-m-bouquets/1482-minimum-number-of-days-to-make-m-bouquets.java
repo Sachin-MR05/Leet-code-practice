@@ -24,7 +24,7 @@ class Solution {
     public boolean canMake(int[] bloomDay,int m,int k,int day){
         int count_f = 0;
         int count_b = 0;
-        int previous = 0;
+
         for(int i =0;i<bloomDay.length;i++){//iterating each day
             if(bloomDay[i] <= day){
                     count_f++;
