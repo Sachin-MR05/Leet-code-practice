@@ -148,6 +148,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1441-build-an-array-with-stack-operations](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1470-shuffle-the-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -416,6 +417,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1004-max-consecutive-ones-iii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1201-ugly-number-iii/) | Medium |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
