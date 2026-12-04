@@ -228,6 +228,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0636-exclusive-time-of-functions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Math
@@ -308,6 +309,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1405-longest-happy-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1405-longest-happy-string/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
