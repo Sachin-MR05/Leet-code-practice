@@ -7,10 +7,7 @@ class MyQueue {
     }
     
     public void push(int x) {
-        if(st.isEmpty()){
-            st.push(x);
-        }
-        else{
+
             while(!st.isEmpty()){
                 st2.push(st.pop());
             }
@@ -18,7 +15,7 @@ class MyQueue {
             while(!st2.isEmpty()){
                 st.push(st2.pop());
             }
-        }
+        
     }
     
     public int pop() {
