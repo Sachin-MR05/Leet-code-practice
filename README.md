@@ -309,6 +309,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1405-longest-happy-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1405-longest-happy-string/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -383,6 +384,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0680-valid-palindrome-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0881-boats-to-save-people/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
