@@ -132,6 +132,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0713-subarray-product-less-than-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
+| [0735-asteroid-collision](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0739-daily-temperatures/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0881-boats-to-save-people/) | Medium |
@@ -161,6 +162,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0735-asteroid-collision](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0735-asteroid-collision/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -231,6 +233,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0496-next-greater-element-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0636-exclusive-time-of-functions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0636-exclusive-time-of-functions/) | Medium |
+| [0735-asteroid-collision](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
