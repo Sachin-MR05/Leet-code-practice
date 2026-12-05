@@ -518,6 +518,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0239-sliding-window-maximum/) | Hard |
 ## Manacher
 | Problem Name | Difficulty |
