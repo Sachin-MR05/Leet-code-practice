@@ -121,6 +121,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0456-132-pattern](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0456-132-pattern/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0636-exclusive-time-of-functions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0636-exclusive-time-of-functions/) | Medium |
@@ -228,6 +229,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0232-implement-queue-using-stacks](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0456-132-pattern](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0456-132-pattern/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0636-exclusive-time-of-functions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
@@ -254,6 +256,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0084-largest-rectangle-in-histogram](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0456-132-pattern](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0456-132-pattern/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0739-daily-temperatures/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Dynamic Programming
