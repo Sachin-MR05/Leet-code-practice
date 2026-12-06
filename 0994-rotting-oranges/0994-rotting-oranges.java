@@ -3,7 +3,7 @@ class Solution {
 
         int m = grid.length;
         int n = grid[0].length;
-
+        if(m == 0) return 0;
         int freshOrange = 0;
         int minuts = 0;
         Queue<int[]> q = new LinkedList<>();
