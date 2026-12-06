@@ -123,6 +123,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0496-next-greater-element-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [0542-01-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0542-01-matrix/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0636-exclusive-time-of-functions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -272,6 +273,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0070-climbing-stairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0542-01-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0542-01-matrix/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0647-palindromic-substrings/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
@@ -364,6 +366,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
+| [0542-01-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -376,6 +379,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
+| [0542-01-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1314-matrix-block-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1314-matrix-block-sum/) | Medium |
