@@ -32,6 +32,7 @@ class Solution {
                     grid[nr][nc] = grid[r][c]+1;
                     minuts = grid[nr][nc]-2;
                     freshOrange--;
+                    if (freshOrange==0) return minuts;
                 }
             }
         }
