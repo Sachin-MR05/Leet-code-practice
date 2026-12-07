@@ -282,6 +282,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -295,6 +296,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0881-boats-to-save-people/) | Medium |
 | [1405-longest-happy-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1405-longest-happy-string/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -331,6 +333,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1405-longest-happy-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1405-longest-happy-string/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
