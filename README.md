@@ -161,6 +161,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1929-concatenation-of-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Simulation
@@ -534,6 +535,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1314-matrix-block-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1314-matrix-block-sum/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2256-minimum-average-difference/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
