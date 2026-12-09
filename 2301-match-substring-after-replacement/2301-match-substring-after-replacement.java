@@ -9,7 +9,6 @@ class Solution {
         int m = s.length() - (n -1);
         for(int i =0;i<m;i++){
             int count = 0;
-            Set<Character> check = new HashSet<>(); 
             for(int j =0;j<n;j++){
                 char main = s.charAt(i+j);
                 char subs = sub.charAt(j);
