@@ -244,6 +244,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0402-remove-k-digits](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0402-remove-k-digits/) | Medium |
 | [0456-132-pattern](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0456-132-pattern/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -272,6 +273,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0402-remove-k-digits](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0402-remove-k-digits/) | Medium |
 | [0456-132-pattern](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0456-132-pattern/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -303,6 +305,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0055-jump-game/) | Medium |
+| [0402-remove-k-digits](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0402-remove-k-digits/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0763-partition-labels](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0763-partition-labels/) | Medium |
 | [0881-boats-to-save-people](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0881-boats-to-save-people/) | Medium |
@@ -333,6 +336,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0125-valid-palindrome](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0127-word-ladder](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0127-word-ladder/) | Hard |
 | [0344-reverse-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0344-reverse-string/) | Easy |
+| [0402-remove-k-digits](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0567-permutation-in-string/) | Medium |
