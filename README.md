@@ -396,6 +396,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
 | [0749-contain-virus](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0749-contain-virus/) | Hard |
+| [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Breadth-First Search
@@ -407,6 +408,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
 | [0749-contain-virus](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0749-contain-virus/) | Hard |
+| [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0994-rotting-oranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -631,6 +633,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Eulerian Circuit
@@ -661,4 +664,12 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 <!---LeetCode Topics End-->
