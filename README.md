@@ -169,6 +169,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3576-transform-array-to-all-equal-elements](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3576-transform-array-to-all-equal-elements/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +231,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1552-magnetic-force-between-two-balls](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2231-largest-number-after-digit-swaps-by-parity/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -271,6 +273,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1201-ugly-number-iii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -317,6 +320,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1405-longest-happy-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1405-longest-happy-string/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3576-transform-array-to-all-equal-elements](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3576-transform-array-to-all-equal-elements/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
