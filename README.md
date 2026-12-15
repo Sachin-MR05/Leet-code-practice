@@ -161,6 +161,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1552-magnetic-force-between-two-balls](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1929-concatenation-of-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1929-concatenation-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -405,6 +406,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0749-contain-virus](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0749-contain-virus/) | Hard |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -420,6 +422,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0994-rotting-oranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -436,6 +439,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0994-rotting-oranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1314-matrix-block-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1314-matrix-block-sum/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
