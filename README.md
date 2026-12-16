@@ -172,6 +172,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3576-transform-array-to-all-equal-elements](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3576-transform-array-to-all-equal-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -306,6 +307,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
