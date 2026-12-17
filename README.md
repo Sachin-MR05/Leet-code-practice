@@ -103,6 +103,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0075-sort-colors](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0075-sort-colors/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0118-pascals-triangle](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0118-pascals-triangle/) | Easy |
+| [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -402,6 +403,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
@@ -414,6 +416,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0127-word-ladder](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0127-word-ladder/) | Hard |
+| [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
@@ -428,12 +431,14 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0542-01-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
