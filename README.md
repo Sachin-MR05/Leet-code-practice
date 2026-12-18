@@ -415,6 +415,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -432,6 +433,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1091-shortest-path-in-binary-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -661,6 +663,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -697,4 +700,16 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 <!---LeetCode Topics End-->
