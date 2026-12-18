@@ -172,6 +172,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2301-match-substring-after-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3576-transform-array-to-all-equal-elements](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3576-transform-array-to-all-equal-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -310,6 +311,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
@@ -588,6 +590,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1352-product-of-the-last-k-numbers](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2256-minimum-average-difference/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -712,4 +715,8 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
