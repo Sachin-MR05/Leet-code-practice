@@ -411,6 +411,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
@@ -426,6 +427,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0127-word-ladder](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0127-word-ladder/) | Hard |
 | [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0542-01-matrix](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
@@ -665,6 +667,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
@@ -705,10 +708,12 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## Kosaraju's Algorithm
 | Problem Name | Difficulty |
