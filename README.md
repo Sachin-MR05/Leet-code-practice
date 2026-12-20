@@ -168,6 +168,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -268,6 +269,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -294,6 +296,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0503-next-greater-element-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0739-daily-temperatures/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
