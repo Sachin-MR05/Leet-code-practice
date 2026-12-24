@@ -278,6 +278,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0070-climbing-stairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0189-rotate-array/) | Medium |
+| [0319-bulb-switcher](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1201-ugly-number-iii/) | Medium |
@@ -730,4 +731,8 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
