@@ -178,6 +178,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [3576-transform-array-to-all-equal-elements](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3576-transform-array-to-all-equal-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -188,6 +189,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1929-concatenation-of-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -217,6 +219,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2295-replace-elements-in-an-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -242,6 +245,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2231-largest-number-after-digit-swaps-by-parity/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
