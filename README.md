@@ -180,6 +180,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -611,6 +612,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
