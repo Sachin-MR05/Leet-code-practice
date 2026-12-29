@@ -175,6 +175,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3576-transform-array-to-all-equal-elements](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3576-transform-array-to-all-equal-elements/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -229,6 +230,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0645-set-mismatch](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0645-set-mismatch/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -326,6 +328,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
@@ -693,6 +696,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -713,6 +717,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -736,6 +741,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0210-course-schedule-ii/) | Medium |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Kosaraju's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
