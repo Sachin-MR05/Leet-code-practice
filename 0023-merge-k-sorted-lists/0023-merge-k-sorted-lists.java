@@ -11,26 +11,48 @@
 class Solution {
     public ListNode mergeKLists(ListNode[] lists) {
 
-        if(lists.length==0) return null;
+        // if(lists.length==0) return null;
 
-        PriorityQueue<ListNode> pq = new PriorityQueue<>((a,b) -> a.val- b.val);
+        // PriorityQueue<ListNode> pq = new PriorityQueue<>((a,b) -> a.val- b.val);
 
-        ListNode temp = new ListNode(0);
+        // ListNode temp = new ListNode(0);
+
+        // ListNode curr = temp;
+
+        // for(int i =0;i<lists.length;i++){
+        //     if(lists[i]!=null)
+        //    pq.add(lists[i]);
+        // }
+
+        // while(!pq.isEmpty()){
+        //     curr.next= pq.poll();
+        //     curr = curr.next;
+        //     if(curr.next != null)
+        //     pq.add(curr.next);
+        // }
+        // return temp.next;
+
+
+        if(lists.length ==0) return null;
+
+        ListNode temp =new ListNode(0);
 
         ListNode curr = temp;
 
-        for(int i =0;i<lists.length;i++){
-            if(lists[i]!=null)
-           pq.add(lists[i]);
+        PriorityQueue<ListNode> pq = new PriorityQueue<>((a,b) -> a.val - b.val);
+
+        for(ListNode node: lists){
+            if(node!=null)
+            pq.add(node);
         }
 
         while(!pq.isEmpty()){
-            curr.next= pq.poll();
+            curr.next = pq.poll();
             curr = curr.next;
-            if(curr.next != null)
-            pq.add(curr.next);
+
+            if(curr.next!=null) pq.add(curr.next);
         }
-        return temp.next;
+    return temp.next;
     }
     // public static ListNode merge(ListNode l1, ListNode l2){
 
