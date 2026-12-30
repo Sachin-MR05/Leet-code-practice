@@ -444,6 +444,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0672-bulb-switcher-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
 | [0749-contain-virus](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0749-contain-virus/) | Hard |
+| [0785-is-graph-bipartite](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -463,6 +464,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0672-bulb-switcher-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
 | [0749-contain-virus](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0749-contain-virus/) | Hard |
+| [0785-is-graph-bipartite](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0994-rotting-oranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0994-rotting-oranges/) | Medium |
@@ -476,6 +478,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -702,6 +705,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -768,4 +772,12 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0319-bulb-switcher/) | Medium |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
