@@ -171,6 +171,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -223,6 +224,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
@@ -397,6 +399,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -709,6 +712,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Eulerian Circuit
@@ -749,11 +753,13 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0797-all-paths-from-source-to-target/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0210-course-schedule-ii/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Kosaraju's Algorithm
