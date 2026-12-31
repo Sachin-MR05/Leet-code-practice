@@ -442,6 +442,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0100-same-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0100-same-tree/) | Easy |
 | [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -463,6 +464,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0100-same-tree/) | Easy |
 | [0127-word-ladder](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0127-word-ladder/) | Hard |
 | [0130-surrounded-regions](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0200-number-of-islands/) | Medium |
@@ -802,12 +804,14 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0100-same-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0100-same-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0100-same-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0100-same-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 <!---LeetCode Topics End-->
