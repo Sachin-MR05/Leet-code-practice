@@ -451,6 +451,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0207-course-schedule](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0210-course-schedule-ii/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0733-flood-fill/) | Easy |
@@ -810,6 +811,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0101-symmetric-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -818,4 +820,9 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0101-symmetric-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
