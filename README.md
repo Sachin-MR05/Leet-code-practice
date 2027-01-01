@@ -580,6 +580,7 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0456-132-pattern](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0456-132-pattern/) | Medium |
 | [0704-binary-search](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0704-binary-search/) | Easy |
@@ -840,4 +841,8 @@ If you’re also practicing **ML/DL + DSA**,  feel free to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Sachin-MR05/Leet-code-practice/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
